@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#060606">
+<meta name="description" content="Informe ejecutivo de Closer Search para Halo Longevity y Dermika">
+<title>Halo Longevity y Dermika · Informe ejecutivo · Closer Search</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 34'%3E%3Cpath d='M15 1 28.5 9v16L15 33 1.5 25V9Z' fill='%23060606' stroke='%23C9A84C' stroke-width='2'/%3E%3Cpath d='m9.5 17.5 4 4 7.5-8.5' fill='none' stroke='%23C9A84C' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--void:#060606;--void2:#0d0d0c;--card:#121211;--card2:#171715;--gold:#C9A84C;--gold2:#E3C77A;--goldd:rgba(201,168,76,.14);--ink:#EDEAE2;--dim:#a39e92;--dim2:#7d786d;--line:rgba(201,168,76,.18);--line2:rgba(237,234,226,.08);--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:var(--void);color:var(--ink);font:17px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+p,li{text-align:justify;hyphens:none;-webkit-hyphens:none}
+a{color:var(--gold)}
+::selection{background:var(--gold);color:var(--void)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.eyebrow{font-family:"Cinzel",serif;letter-spacing:.18em;font-size:12.5px;color:var(--gold);text-transform:uppercase}
+.gold{color:var(--gold)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.on{background:rgba(6,6,6,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-family:"Cinzel",serif;letter-spacing:.06em;font-size:15px;white-space:nowrap}
+.logo b{color:var(--gold);font-weight:600}
+.links{display:flex;gap:18px;font-size:14px;white-space:nowrap}
+.links a{color:var(--dim);text-decoration:none;transition:color .2s}
+.links a:hover,.links a.act{color:var(--gold)}
+.nav .cta-s{font-size:14px;padding:9px 16px;border:1px solid var(--gold);border-radius:40px;text-decoration:none;white-space:nowrap}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold2));width:0}
+@media(max-width:1100px){.links{display:none}}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;position:relative;overflow:hidden;padding:120px 0 80px}
+.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(60% 50% at 75% 35%,rgba(201,168,76,.16),transparent 60%),radial-gradient(40% 40% at 10% 90%,rgba(201,168,76,.08),transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(70% 60% at 60% 40%,#000,transparent);-webkit-mask-image:radial-gradient(70% 60% at 60% 40%,#000,transparent);pointer-events:none;opacity:.6}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:40px;align-items:center}
+.hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(46px,8vw,104px);line-height:.95;margin:22px 0 18px;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:500}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:#cfcabe;max-width:58ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font-size:14px;color:var(--dim)}
+.meta b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.seal{width:min(100%,360px);justify-self:center;aspect-ratio:1}
+.seal path{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.4s .3s cubic-bezier(.6,0,.2,1) forwards}
+.seal .ck{stroke-dasharray:60;stroke-dashoffset:60;animation:draw 1s 2.1s ease forwards}
+.seal circle{animation:spin 60s linear infinite;transform-origin:50% 50%}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}
+.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;color:var(--dim2);z-index:1;text-transform:uppercase}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.seal{width:200px;order:-1;justify-self:start}}
+/* sections */
+.sec{padding:clamp(80px,11vw,140px) 0;border-top:1px solid var(--line2);position:relative}
+.sec.alt{background:var(--void2)}
+.head{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.head h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(36px,5vw,62px);line-height:1;margin:14px 0 0;text-wrap:balance}
+.head p{margin:0;color:#cfcabe;font-size:18px}
+.num{font-family:"Cinzel",serif;color:var(--gold);font-size:13px;letter-spacing:.2em}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.kpi{background:var(--void);padding:30px 26px}
+.kpi b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(44px,5vw,64px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.kpi span{display:block;margin-top:10px;color:var(--dim);font-size:15px;line-height:1.45;text-align:left}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.insights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.ins{border-left:2px solid var(--gold);padding:4px 0 4px 20px}
+.ins p{margin:0}
+@media(max-width:860px){.insights{grid-template-columns:1fr}}
+/* two col */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.two p:first-child{margin-top:0}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pill{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:22px}
+.pill b{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;color:var(--gold);display:block;line-height:1.1}
+.pill span{color:var(--dim);font-size:15px;display:block;margin-top:6px;line-height:1.5;text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{border:1px solid var(--line);border-radius:40px;padding:7px 15px;font-size:14px;color:#d8d3c6;background:rgba(201,168,76,.05)}
+/* evolution */
+.evo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative;margin-bottom:56px}
+.evo::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:linear-gradient(90deg,var(--line),var(--gold),var(--line))}
+.evo div{padding:34px 20px 0 0;position:relative}
+.evo div::before{content:"";position:absolute;top:3px;left:0;width:13px;height:13px;border-radius:50%;background:var(--void2);border:2px solid var(--gold)}
+.evo b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold);font-weight:600;display:block;line-height:1}
+.evo span{display:block;color:#cfcabe;font-size:15px;margin-top:8px;line-height:1.5;text-align:left}
+@media(max-width:860px){.evo{grid-template-columns:1fr 1fr;row-gap:24px}.evo::before{display:none}}
+.stairs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end}
+.step{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line2);border-top:2px solid var(--gold);border-radius:10px 10px 4px 4px;padding:18px 16px;display:flex;flex-direction:column;justify-content:flex-end}
+.step:nth-child(1){min-height:150px}.step:nth-child(2){min-height:190px}.step:nth-child(3){min-height:230px}.step:nth-child(4){min-height:270px}.step:nth-child(5){min-height:310px}.step:nth-child(6){min-height:350px;background:linear-gradient(180deg,rgba(201,168,76,.22),var(--card));border-color:var(--line)}
+.step i{font-style:normal;font-family:"Cinzel",serif;font-size:11px;letter-spacing:.15em;color:var(--dim2)}
+.step b{display:block;font-size:16px;line-height:1.3;margin:6px 0}
+.step em{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--gold);font-weight:600;line-height:1}
+.step small{display:block;color:var(--dim);font-size:13px;margin-top:8px;line-height:1.4}
+@media(max-width:980px){.stairs{grid-template-columns:repeat(3,minmax(0,1fr))}.step{min-height:0!important}}
+@media(max-width:560px){.stairs{grid-template-columns:1fr 1fr}}
+.foot{font-size:14px;color:var(--dim2);margin-top:18px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:26px;transition:border-color .3s,transform .3s}
+.card:hover{border-color:var(--line);transform:translateY(-3px)}
+.card .ic{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold);margin-bottom:18px}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;margin:0 0 8px;line-height:1.1}
+.card p{margin:0;color:#cfcabe;font-size:15.5px}
+.card .big{font-family:"Cormorant Garamond",serif;font-size:44px;color:var(--gold);line-height:1;display:block;margin-bottom:8px}
+/* funnel */
+.funnel{display:grid;gap:10px;margin-top:8px}
+.fn{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}
+.fn span{font-size:14px;color:var(--dim);text-align:right}
+.fn i{display:block;height:46px;border-radius:6px;background:linear-gradient(90deg,var(--gold),rgba(201,168,76,.45));position:relative}
+.fn i.leak{background:repeating-linear-gradient(135deg,rgba(201,168,76,.32) 0 8px,rgba(201,168,76,.12) 8px 16px);border:1px dashed var(--gold)}
+.fn i em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:13px;color:var(--void);font-weight:600}
+.fn i.leak em{color:var(--gold2)}
+@media(max-width:560px){.fn{grid-template-columns:1fr;gap:6px}.fn span{text-align:left}}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.list li{padding-left:30px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:1px;background:var(--gold)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.vs>div{border-radius:var(--r);padding:30px;background:var(--card);border:1px solid var(--line2)}
+.vs>div.warn{border-color:var(--line);background:linear-gradient(160deg,rgba(201,168,76,.1),var(--card) 55%)}
+.vs h3{font-family:"Cormorant Garamond",serif;font-size:28px;margin:0 0 18px;font-weight:600}
+@media(max-width:860px){.vs{grid-template-columns:1fr}}
+.qs{counter-reset:q;display:grid;gap:12px;margin-top:22px}
+.qs li{list-style:none;counter-increment:q;padding:18px 20px 18px 64px;position:relative;background:var(--void);border:1px solid var(--line2);border-radius:10px}
+.qs li::before{content:"0" counter(q);position:absolute;left:20px;top:16px;font-family:"Cinzel",serif;color:var(--gold);font-size:15px}
+.qs b{display:block;margin-bottom:2px}
+/* fronts */
+.fronts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.front{border:1px solid var(--line2);border-radius:var(--r);padding:34px;background:var(--card);position:relative;overflow:hidden}
+.front::after{content:attr(data-n);position:absolute;right:20px;top:-8px;font-family:"Cormorant Garamond",serif;font-size:120px;color:rgba(201,168,76,.07);font-weight:600;line-height:1}
+.front h3{font-family:"Cormorant Garamond",serif;font-size:30px;margin:0 0 10px;font-weight:600;position:relative;z-index:1}
+.front p{margin:0;color:#cfcabe;position:relative;z-index:1}
+.front .tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-family:"Cinzel",serif}
+@media(max-width:860px){.fronts{grid-template-columns:1fr}}
+.care{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.care div{border-top:1px solid var(--gold);padding-top:16px}
+.care b{display:block;font-size:16px;margin-bottom:6px}
+.care p{margin:0;font-size:15px;color:var(--dim)}
+@media(max-width:860px){.care{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.care{grid-template-columns:1fr}}
+/* flow to guide */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-bottom:48px}
+.fl{padding:26px 24px;border:1px solid var(--line2);background:var(--card);position:relative}
+.fl:first-child{border-radius:var(--r) 0 0 var(--r)}.fl:last-child{border-radius:0 var(--r) var(--r) 0;background:linear-gradient(160deg,rgba(201,168,76,.16),var(--card) 60%);border-color:var(--line)}
+.fl+.fl{border-left:0}
+.fl i{font-style:normal;font-family:"Cinzel",serif;font-size:12px;letter-spacing:.15em;color:var(--gold)}
+.fl b{display:block;font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:600;margin:8px 0 6px;line-height:1.1}
+.fl span{color:var(--dim);font-size:14.5px;line-height:1.5;display:block;text-align:left}
+@media(max-width:860px){.flow{grid-template-columns:1fr 1fr}.fl{border-radius:0!important;border-left:1px solid var(--line2)!important}}
+.window{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0a0a09;box-shadow:0 40px 120px -40px rgba(201,168,76,.25)}
+.wbar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line2);background:#0f0f0e}
+.wbar i{width:10px;height:10px;border-radius:50%;background:#2a2926}
+.wbar span{margin-left:10px;font-size:13px;color:var(--dim)}
+.wtabs{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line2);overflow-x:auto;scrollbar-width:none}
+.wtabs button{flex:none;border:1px solid var(--line);background:transparent;color:#d8d3c6;border-radius:40px;padding:7px 14px;font:500 13px "DM Sans",sans-serif;cursor:pointer}
+.wtabs button.on{background:var(--gold);color:var(--void);border-color:var(--gold)}
+.wtabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wbody{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);min-height:300px}
+.wmain{padding:28px;border-right:1px solid var(--line2)}
+.wmain .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-family:"Cinzel",serif}
+.wmain h4{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,28px);font-weight:500;line-height:1.3;margin:10px 0 18px;text-align:left}
+.wmain .src{font-size:13px;color:var(--dim2);margin-top:18px;text-align:left}
+.ans{display:grid;gap:8px}
+.ans span{border:1px solid var(--line2);border-radius:8px;padding:10px 14px;font-size:14.5px;color:#d8d3c6}
+.wside{padding:24px;font-size:14px;color:var(--dim)}
+.wside b{display:block;color:var(--ink);font-size:14px;margin:14px 0 4px}
+.wside b:first-child{margin-top:0}
+@media(max-width:760px){.wbody{grid-template-columns:1fr}.wmain{border-right:0;border-bottom:1px solid var(--line2)}}
+/* timeline */
+.tl{display:grid;gap:0;border-left:1px solid var(--line);margin-left:8px}
+.tl div{padding:0 0 34px 34px;position:relative}
+.tl div::before{content:"";position:absolute;left:-7px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--void);border:2px solid var(--gold)}
+.tl i{font-style:normal;font-family:"Cinzel",serif;font-size:12px;letter-spacing:.15em;color:var(--gold)}
+.tl b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;margin:4px 0;line-height:1.15}
+.tl p{margin:0;color:#cfcabe}
+.money{margin-top:36px;padding:28px 30px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(120deg,rgba(201,168,76,.12),transparent 70%);display:flex;gap:22px;align-items:center}
+.money b{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--gold);line-height:1;white-space:nowrap}
+.money p{margin:0}
+@media(max-width:560px){.money{flex-direction:column;align-items:flex-start}}
+/* final */
+.final{text-align:center;padding:clamp(100px,14vw,170px) 0;position:relative;overflow:hidden;border-top:1px solid var(--line2)}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 100%,rgba(201,168,76,.2),transparent 70%)}
+.final .wrap{position:relative}
+.final h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(40px,6vw,76px);line-height:1;margin:16px auto 20px;max-width:16ch;text-wrap:balance}
+.final p{max-width:62ch;margin:0 auto;color:#cfcabe;text-align:center}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:16px 30px;border-radius:60px;background:var(--gold);color:var(--void);font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s;font-family:"DM Sans",sans-serif}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.btn.ghost:hover{background:rgba(201,168,76,.1)}
+.btn:focus-visible,.cta-s:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.final .btn{margin-top:38px}
+.sign{border-top:1px solid var(--line2);padding:48px 0 56px}
+.sign .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end}
+.sign .n{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;line-height:1.1}
+.sign .r{color:var(--dim);font-size:14.5px}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.seal path,.seal .ck{stroke-dashoffset:0}}
+/* ajustes */
+.hero h1{font-size:clamp(46px,7vw,92px)}
+.hero h1 em{display:block;font-size:.6em;line-height:1.08;margin-top:.18em}
+.head{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.head h2{font-size:clamp(34px,4.4vw,56px)}
+.kpi b{white-space:nowrap;font-size:clamp(38px,4.2vw,58px)}
+.money b{flex:none;white-space:nowrap}
+#captacion .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.care{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
+@media(max-width:560px){.care{grid-template-columns:1fr}}
+.step small,.fl span,.evo span,.kpi span,.pill span{text-align:left}
+
+
+
+#tranquilidad .care{margin-top:24px}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="wrap">
+<a class="logo" href="#top"><svg width="26" height="30" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28.5 9v16L15 33 1.5 25V9Z" fill="none" stroke="#C9A84C" stroke-width="1.6"/><path d="m9.5 17.5 4 4 7.5-8.5" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CLOSER <b>SEARCH</b></span></a>
+<div class="links"><a href="#resumen">Resumen</a><a href="#clinicas">Clínicas</a><a href="#recorrido">Recorrido</a><a href="#vemos">Lo que vemos</a><a href="#tranquilidad">Tranquilidad</a><a href="#equipo">Equipo</a><a href="#guia">Guía</a><a href="#arranque">Arranque</a></div>
+<a class="cta-s" href="cuestionario.html">Cuestionario</a>
+</div><i class="bar" id="bar"></i></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<div class="eyebrow">Informe ejecutivo · Diciembre 2026</div>
+<h1>Halo Longevity y Dermika<br><em>un equipo de cierre que cuida como tú</em></h1>
+<p class="lead">Lo que hemos entendido de tus dos clínicas, lo que vemos desde fuera y cómo un equipo de cierre seleccionado por su sensibilidad, y aprobado por ti, puede acompañar a cada paciente desde la primera consulta hasta su decisión.</p>
+<div class="meta"><div>Para<b>Noelia Jiménez Ibáñez</b></div><div>Preparado por<b>Closer Search</b></div><div>Siguiente paso<b>Cuestionario de diagnóstico</b></div></div>
+</div>
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="94" fill="none" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="2 6"/><path d="M100 22 168 61v78l-68 39-68-39V61Z" fill="none" stroke="#C9A84C" stroke-width="2.2"/><path d="M100 44 148 72v56l-48 28-48-28V72Z" fill="none" stroke="rgba(201,168,76,.4)" stroke-width="1"/><path class="ck" d="m76 102 17 17 32-36" fill="none" stroke="#E3C77A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div><div class="scroll">Desliza</div></header>
+
+<section class="sec" id="resumen"><div class="wrap">
+<div class="head rv"><div><div class="num">01 · En resumen</div><h2>Dos clínicas con prestigio y una misma duda razonable</h2></div><p>Quieres incorporar closers a Dermika y a Halo Longevity. Y te preocupa, con razón, que alguien de fuera hable con tus pacientes sin la sensibilidad que exigen estos temas. Este informe está construido alrededor de esa preocupación.</p></div>
+<div class="kpis rv">
+<div class="kpi"><b data-n="2">2</b><span>clínicas con un mismo enfoque médico, en Girona y en el Empordà</span></div>
+<div class="kpi"><b data-n="15">15</b><span>años de trayectoria de Dermika en medicina estética y láser</span></div>
+<div class="kpi"><b data-n="11">11</b><span>programas y retiros en Halo Longevity, de Hormonal Balance a los retiros corporativos</span></div>
+<div class="kpi"><b data-n="6">6</b><span>meses de financiación sin intereses en Dermika</span></div>
+</div>
+<div class="insights">
+<div class="ins rv"><p>Las dos clínicas transmiten lo más difícil de construir, la confianza. Trayectoria, tecnología médica y un trato que las pacientes destacan.</p></div>
+<div class="ins rv"><p>Halo vende procesos, no tratamientos sueltos. Un programa de longevidad o un retiro se decide en una conversación, no con un precio por mensaje.</p></div>
+<div class="ins rv"><p>Muchos de los temas de Halo son íntimos, como la menopausia, la ginecología regenerativa, el peso o la psicología. Por eso la sensibilidad no es un extra, es la condición.</p></div>
+</div>
+</div></section>
+
+<section class="sec alt" id="clinicas"><div class="wrap">
+<div class="head rv"><div><div class="num">02 · Tus dos clínicas</div><h2>Medicina estética de referencia y longevidad integral</h2></div><p>Dos negocios distintos sobre una misma persona y una misma forma de entender la salud, con rigor médico, resultados naturales y trato cercano.</p></div>
+<div class="two">
+<div class="rv">
+<p><b class="gold">Dermika</b> es tu clínica de medicina estética, tecnología láser y estética avanzada en Girona, con quince años de recorrido. Tiene unidad capilar, ginecoestética y unidad de sobrepeso, tienda online, app propia y financiación sin intereses, y reserva directa por WhatsApp.</p>
+<div class="chips"><span class="chip">ULTRAFORMER MPT</span><span class="chip">MORPHEUS 8</span><span class="chip">LUMENIS M22</span><span class="chip">EMSCULPT</span></div>
+<p style="margin-top:28px"><b class="gold">Halo Longevity</b> es tu nueva clínica de longevidad en Torremirona, con medicina de precisión, seguimiento médico y planes personalizados en un entorno de calma, además de programas propios y retiros para personas, parejas y empresas.</p>
+<div class="chips"><span class="chip">Hormonal Balance</span><span class="chip">Metabolic Woman</span><span class="chip">Pause and Reset</span><span class="chip">Woman Intim</span><span class="chip">Hair Longevity Reset</span><span class="chip">Retiros</span></div>
+</div>
+<div class="pillars rv">
+<div class="pill"><b>Medicina de precisión</b><span>Consultas, pruebas médicas, terapia intravenosa y pérdida de peso.</span></div>
+<div class="pill"><b>Salud de la mujer</b><span>Ginecología regenerativa y sexología, y programas propios para cada etapa.</span></div>
+<div class="pill"><b>Estética y capilar</b><span>Medicina estética facial y corporal, láser médico y unidad capilar.</span></div>
+<div class="pill"><b>Bienestar integral</b><span>Fisioterapia, osteopatía, psicología, rituales y retiros.</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec" id="recorrido"><div class="wrap">
+<div class="head rv"><div><div class="num">03 · El recorrido de la paciente</div><h2>Del primer mensaje al plan personalizado</h2></div><p>En las dos clínicas el camino empieza igual, con una consulta por WhatsApp, y la decisión importante llega después de la valoración médica. Ese es el tramo donde un equipo de cierre puede ayudar.</p></div>
+<div class="evo rv">
+<div><b>Origen</b><span>Nace Dermika en Girona como centro de medicina estética y láser.</span></div>
+<div><b>Tecnología</b><span>Llegan los equipos médicos de referencia y nuevas unidades, como la capilar y la de sobrepeso.</span></div>
+<div><b>Digital</b><span>Tienda online, app propia, financiación y reserva directa por WhatsApp.</span></div>
+<div><b>2026</b><span>Nueva apertura de Halo Longevity en Torremirona, con programas y retiros.</span></div>
+</div>
+<div class="stairs rv">
+<div class="step"><i>01</i><b>Contenido y recomendación</b><em>Interés</em><small>Instagram, web y boca a boca</small></div>
+<div class="step"><i>02</i><b>Consulta por WhatsApp</b><em>Contacto</em><small>Precio, dudas y disponibilidad</small></div>
+<div class="step"><i>03</i><b>Valoración médica</b><em>Consulta</em><small>La doctora escucha y propone</small></div>
+<div class="step"><i>04</i><b>Plan personalizado</b><em>Presupuesto</em><small>Tratamiento o programa</small></div>
+<div class="step"><i>05</i><b>Inicio del plan</b><em>Decisión</em><small>Pago, financiación o bono</small></div>
+<div class="step"><i>06</i><b>Seguimiento y continuidad</b><em>Fidelidad</em><small>Revisiones, retiros y la otra clínica</small></div>
+</div>
+<p class="foot rv">Recorrido según lo que muestran tus webs. Lo afinamos con tus respuestas al cuestionario.</p>
+</div></section>
+
+<section class="sec alt" id="captacion"><div class="wrap">
+<div class="head rv"><div><div class="num">04 · Cómo llegan tus pacientes</div><h2>Un primer paso muy fácil de dar</h2></div><p>Las dos clínicas ponen la reserva a un clic. Es una gran ventaja, siempre que al otro lado alguien responda rápido y acompañe después.</p></div>
+<div class="grid">
+<div class="card rv"><span class="big">1 clic</span><h3>Reserva por WhatsApp</h3><p>El botón de reservar cita lleva directamente a WhatsApp, tanto en Dermika como en Halo Longevity.</p></div>
+<div class="card rv"><span class="big">2</span><h3>Marcas en Instagram</h3><p>@dermikamedic y @halolongevity, con YouTube en Halo, y reseñas que hablan del trato y del ambiente.</p></div>
+<div class="card rv"><span class="big">App</span><h3>Tienda online y app</h3><p>Dermika vende tratamientos y bonos online y tiene app propia con descuento en la primera compra.</p></div>
+<div class="card rv"><span class="big">Day Pass</span><h3>Puertas de entrada en Halo</h3><p>Day Pass, tarjeta regalo, eventos y comunidad, una forma de conocer la clínica antes de un programa.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="vemos"><div class="wrap">
+<div class="head rv"><div><div class="num">05 · Lo que vemos</div><h2>El valor se queda entre la consulta y la decisión</h2></div><p>No es un problema de prestigio ni de oferta. Es el tramo en el que una paciente interesada necesita respuesta, escucha y acompañamiento, y a menudo no lo recibe a tiempo.</p></div>
+<div class="two" style="margin-bottom:48px">
+<div class="funnel rv" aria-label="De la consulta a la decisión, ilustrativo">
+<div class="fn"><span>Interés</span><i style="width:100%"><em>Redes, web y recomendación</em></i></div>
+<div class="fn"><span>Consulta</span><i style="width:78%"><em>WhatsApp</em></i></div>
+<div class="fn"><span>Valoración</span><i class="leak" style="width:44%"><em>Aquí se pierde</em></i></div>
+<div class="fn"><span>Decisión</span><i style="width:24%"></i></div>
+</div>
+<div class="rv"><p style="margin-top:0">En salud y estética el momento importa. Quien pregunta un precio y no recibe una conversación, compara con otra clínica. Quien sale de la valoración con su plan y «se lo quiere pensar», sin que nadie la acompañe, suele dejarlo pasar.</p><p>Y en Halo hay un reto añadido. Sus programas no se entienden con un precio. Hace falta escuchar el momento de cada persona antes de proponer nada.</p><p class="foot" style="text-align:left">Gráfico ilustrativo. Las proporciones reales las medimos con tus datos.</p></div>
+</div>
+<div class="vs">
+<div class="rv"><h3>Lo que ya funciona</h3><ul class="list">
+<li>Prestigio y trayectoria. Quince años de Dermika y un equipo médico que firma cada tratamiento.</li>
+<li>Tecnología médica de primer nivel y una propuesta integral en Halo que pocas clínicas tienen.</li>
+<li>Reseñas que destacan el trato, el ambiente y a las profesionales por su nombre.</li>
+<li>Dos marcas que ya se conectan. Dermika anuncia la apertura de Halo.</li>
+</ul></div>
+<div class="warn rv"><h3>Dónde creemos que se queda el valor</h3><ol class="qs" style="margin-top:0">
+<li><b>Consultas de WhatsApp</b>¿Quién responde, en cuánto tiempo y qué pasa con quien pregunta un precio y no vuelve a escribir?</li>
+<li><b>Presupuestos en el aire</b>Pacientes que hacen la valoración, reciben su plan y nadie las acompaña después.</li>
+<li><b>Programas que piden conversación</b>Halo necesita una escucha que hoy depende del tiempo de tu equipo médico.</li>
+<li><b>El puente entre clínicas</b>¿Cuántas pacientes de Dermika conocen lo que ofrece Halo?</li>
+</ol></div>
+</div>
+</div></section>
+
+<section class="sec alt" id="tranquilidad"><div class="wrap">
+<div class="head rv"><div><div class="num">06 · Tu tranquilidad</div><h2>Tu miedo es nuestro primer criterio de selección</h2></div><p>En una clínica, una llamada torpe se paga con la confianza de la paciente. Por eso no te pedimos que confíes. Te proponemos un sistema en el que tú controlas cada paso.</p></div>
+<div class="fronts">
+<div class="front rv" data-n="1"><span class="tag">Selección</span><h3>Por sensibilidad, no solo por cierre</h3><p>Cada candidata pasa un roleplay con casos reales de tus clínicas, como una mujer en la menopausia que llega a Hormonal Balance o una paciente de la unidad de sobrepeso. Valoramos cómo escucha, cómo pregunta y si sabe parar.</p></div>
+<div class="front rv" data-n="2"><span class="tag">Tu decisión</span><h3>Tú tienes la última palabra</h3><p>Solo te presentamos los perfiles que superan ese filtro, y la entrevista final la haces tú. Nadie habla con tus pacientes sin tu visto bueno.</p></div>
+<div class="front rv" data-n="3"><span class="tag">Formación</span><h3>Primero aprenden tu casa</h3><p>Antes de la primera llamada, formación con tu equipo sobre cada tratamiento, cada programa, vuestro lenguaje y lo que nunca se dice. Ante la paciente se presentan como coordinadoras de pacientes, no como vendedoras.</p></div>
+<div class="front rv" data-n="4"><span class="tag">Línea roja médica</span><h3>Nadie diagnostica ni promete</h3><p>No opinan sobre diagnósticos, no recomiendan tratamientos ni prometen resultados. Cualquier duda médica se anota y pasa a la valoración con la doctora. La regla va escrita dentro de la guía de cada llamada.</p></div>
+<div class="front rv" data-n="5"><span class="tag">Arranque gradual</span><h3>Pocas llamadas, y tú escuchando</h3><p>Empezamos con pocos contactos y de menor riesgo, como presupuestos pendientes o consultas sin respuesta. Tú o quien elijas podéis escuchar las primeras llamadas y decidir si se avanza.</p></div>
+<div class="front rv" data-n="6"><span class="tag">Calidad</span><h3>Medimos el trato, no solo las ventas</h3><p>Revisión semanal de llamadas e informe de cómo se sienten las pacientes, de las incidencias si las hubiera y de las conversaciones en las que se decidió no insistir.</p></div>
+</div>
+<div class="care">
+<div class="rv"><b>Sustitución inmediata</b><p>Si un perfil no encaja, se cambia, sin discusiones y sin esperar a que haya un problema serio.</p></div>
+<div class="rv"><b>Confidencialidad</b><p>Acuerdo de confidencialidad firmado por cada persona del equipo.</p></div>
+<div class="rv"><b>Datos de salud</b><p>Acceso solo a lo imprescindible para cada llamada, nunca al historial clínico completo.</p></div>
+<div class="rv"><b>Sin presión</b><p>Nadie usa la urgencia ni el miedo para cerrar. La decisión es siempre de la paciente.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="equipo"><div class="wrap">
+<div class="head rv"><div><div class="num">07 · Dónde actuaría el equipo de cierre</div><h2>Cuatro frentes, un mismo cuidado</h2></div><p>Un equipo en remoto, formado en tu forma de trabajar, que se presenta como parte de cada clínica y acompaña a la paciente hasta su decisión. No asume tareas presenciales.</p></div>
+<div class="fronts">
+<div class="front rv" data-n="1"><span class="tag">Las dos clínicas</span><h3>Responder rápido y con cercanía</h3><p>Atender las consultas de WhatsApp a tiempo, entender qué busca cada persona y convertir esas consultas en valoraciones con la doctora.</p></div>
+<div class="front rv" data-n="2"><span class="tag">Halo Longevity</span><h3>Acompañar los programas y retiros</h3><p>Una conversación que entiende el momento de cada persona y la lleva a la valoración médica. Después, acompañar la decisión del plan que propone la doctora.</p></div>
+<div class="front rv" data-n="3"><span class="tag">Dermika</span><h3>Seguir los presupuestos pendientes</h3><p>Volver a hablar con quien hizo la valoración y se lo quiere pensar, resolver dudas no médicas y presentar la financiación cuando ayude.</p></div>
+<div class="front rv" data-n="4"><span class="tag">Entre clínicas</span><h3>Dar a conocer Halo a quien encaje</h3><p>Con mucho cuidado y solo si la paciente muestra interés, presentar Halo a pacientes de Dermika que buscan algo más que estética.</p></div>
+</div>
+<div class="care">
+<div class="rv"><b>Tu tono</b><p>Guía de ventas hecha a medida, con tu lenguaje y tus protocolos.</p></div>
+<div class="rv"><b>Tus límites</b><p>Temas que no se tocan y derivación a la doctora en cualquier duda médica.</p></div>
+<div class="rv"><b>Visibilidad</b><p>Cada llamada queda registrada con los mismos datos en tu sistema.</p></div>
+<div class="rv"><b>Mejora continua</b><p>Objeciones y motivos de decisión vuelven a tu marketing.</p></div>
+</div>
+</div></section>
+
+<section class="sec alt" id="guia"><div class="wrap">
+<div class="head rv"><div><div class="num">08 · De tus respuestas a la guía de ventas</div><h2>Cada respuesta construye una pieza del proceso</h2></div><p>El cuestionario no es un trámite. Con él construimos el informe operativo del equipo y la guía de ventas interactiva que acompaña cada conversación, y la apruebas tú antes de usarla.</p></div>
+<div class="flow rv">
+<div class="fl"><i>Paso 1</i><b>Cuestionario</b><span>Tus tratamientos, programas, protocolos, límites y materiales.</span></div>
+<div class="fl"><i>Paso 2</i><b>Informe operativo</b><span>Todo lo que el equipo debe saber de cada clínica, en un solo documento.</span></div>
+<div class="fl"><i>Paso 3</i><b>Equipo de cierre</b><span>Perfiles seleccionados con roleplay de casos de tus clínicas y aprobados por ti.</span></div>
+<div class="fl"><i>Paso 4</i><b>Guía de ventas</b><span>La herramienta que guía cada llamada, cada mensaje y cada cita.</span></div>
+</div>
+<div class="window rv" aria-label="Vista previa de la guía de ventas">
+<div class="wbar"><i></i><i></i><i></i><span>Guía de ventas · Halo Longevity y Dermika · vista previa</span></div>
+<div class="wtabs" id="wtabs" role="tablist"></div>
+<div class="wbody"><div class="wmain" id="wmain" aria-live="polite"></div><div class="wside" id="wside"></div></div>
+</div>
+<p class="foot rv">Vista previa ilustrativa. Los textos definitivos se escriben con tus respuestas y los revisas tú antes de usarlos.</p>
+</div></section>
+
+<section class="sec" id="arranque"><div class="wrap">
+<div class="head rv"><div><div class="num">09 · Cómo arrancaríamos</div><h2>Paso a paso, y con tu visto bueno en cada uno</h2></div><p>Empezamos con una prueba acotada en una clínica para fijar objetivos con tus datos, no con suposiciones.</p></div>
+<div class="two">
+<div class="tl rv">
+<div><i>Paso 1</i><b>Tus respuestas</b><p>El cuestionario de diagnóstico, para no dar nada por supuesto.</p></div>
+<div><i>Paso 2</i><b>Informe operativo y guía de ventas</b><p>Construidos con tus protocolos y aprobados por ti.</p></div>
+<div><i>Paso 3</i><b>Selección del equipo</b><p>Roleplay con casos de tus clínicas y entrevista final contigo.</p></div>
+<div><i>Paso 4</i><b>Prueba con un primer bloque</b><p>Pocos contactos, de menor riesgo, con escucha de las primeras llamadas e informe semanal.</p></div>
+<div style="padding-bottom:0"><i>Paso 5</i><b>Segunda clínica y continuidad</b><p>Si funciona, se amplía a la otra clínica y a más frentes.</p></div>
+</div>
+<div class="rv">
+<p style="margin-top:0">Trabajamos con tus herramientas (tu agenda, tu WhatsApp y tus formas de pago oficiales), dejando cada conversación registrada con los mismos datos. Recibirás informes de resultados, de calidad del trato y un análisis de objeciones y motivos de decisión que alimenta tu comunicación.</p>
+<p>Una coordinación sencilla, con un grupo de WhatsApp del proyecto y una reunión breve de seguimiento cada semana, para ajustar sobre la marcha.</p>
+<div class="money"><b>0 € fijos</b><p>Sin cuota fija ni pagos por adelantado. Solo cobramos cuando tu equipo cierra. La comisión se acuerda contigo antes de empezar.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="final" id="siguiente"><div class="wrap">
+<div class="eyebrow rv">10 · El siguiente paso</div>
+<h2 class="rv">Cuéntanos tus clínicas por dentro</h2>
+<p class="rv">Un cuestionario de diagnóstico por bloques sobre tus dos clínicas, sus tratamientos y programas, las consultas y presupuestos de hoy, tus pacientes, los límites que nadie debe cruzar y lo que necesitas ver para estar tranquila. Se guarda solo y puedes hacerlo en varios días.</p>
+<a class="btn rv" href="cuestionario.html">Abrir el cuestionario de diagnóstico <span aria-hidden="true">→</span></a>
+</div></section>
+
+<footer class="sign"><div class="wrap">
+<div><div class="n">David Martínez-Bayer</div><div class="r">CEO y Fundador de Closer Search</div></div>
+<div class="r" style="text-align:right"><a href="https://www.closersearch.com">www.closersearch.com</a><br>david@closersearch.com · +34 663 347 696</div>
+</div></footer>
+
+<script>(function(){
+var d=document,nav=d.getElementById('nav'),bar=d.getElementById('bar');
+function sc(){var h=d.documentElement,y=h.scrollTop,m=h.scrollHeight-h.clientHeight;nav.classList.toggle('on',y>30);bar.style.width=(m>0?y/m*100:0)+'%';
+var cur='';d.querySelectorAll('section[id]').forEach(function(s){if(s.getBoundingClientRect().top<140)cur=s.id});
+d.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+cur)})}
+addEventListener('scroll',sc,{passive:true});sc();
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){var n=+el.dataset.n,dot=el.dataset.f==='dot',t0=null;if(red)return;
+function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),v=Math.round(n*(1-Math.pow(1-p,3)));el.textContent=dot?v.toLocaleString('es-ES'):v;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+d.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else d.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+var T=[
+['Ficha de la paciente','Antes de llamar','Clínica, origen de la consulta, tratamiento o programa que le interesa y si ya hizo la valoración. Todo a la vista antes de marcar.',['Clínica · Halo Longevity o Dermika','Origen · WhatsApp, web, Instagram o paciente','Coordinadora asignada'],'Herramientas y accesos · Consultas y WhatsApp hoy'],
+['Consultas','Responder a tiempo','«Hola, [Nombre]. Soy [Coordinadora], de Halo Longevity. Nos escribiste por el programa Hormonal Balance. ¿Te va bien que hablemos unos minutos con calma?»',['Mensaje según la clínica y el origen','Seguimiento de quien no respondió','Recordatorio de la valoración'],'Consultas y WhatsApp hoy · Material para el equipo'],
+['Tratamientos y programas','La oferta, clara','Qué incluye cada tratamiento y programa, a quién le conviene y cuál es el siguiente paso natural de cada paciente.',['Programas y retiros de Halo','Tratamientos y bonos de Dermika','Puente entre clínicas'],'Halo · programas y retiros · Dermika · tratamientos'],
+['Marcos','Lo que el equipo nunca hace','Nadie diagnostica, nadie recomienda tratamientos ni promete resultados, y nadie usa la urgencia o el miedo para presionar.',['Temas que no se tocan','Derivación a la doctora','Frases que no se usan'],'Sensibilidad y límites'],
+['Llamada en vivo','La coordinadora pregunta','«Cuéntame, ¿qué te ha llevado a interesarte por el programa?»',['Estoy en la menopausia y no me reconozco','Me noto sin energía y quiero prevenir','Tengo una enfermedad y quiero saber si me irá bien → se deriva a la doctora'],'El recorrido de la paciente · Tus pacientes'],
+['Dudas y objeciones','Si la paciente dice','«Me lo tengo que pensar.»',['Se pregunta con tacto qué necesita para decidir','Se acuerda un día concreto para volver a hablar','Sin presión y sin descuentos inventados'],'Presupuestos y seguimiento'],
+['Cita y pagos','Cuando la paciente decide','Reserva de la valoración o del tratamiento, formas de pago y financiación oficiales y mensaje de confirmación, enviables por WhatsApp o correo con un clic.',['Valoración médica','Pago, bono o financiación','Confirmación y recordatorio'],'Pagos y después de la cita'],
+['Ficha para tu sistema','Al colgar','Resultado, dudas, objeciones y siguiente paso, con el formato de tu agenda o CRM para copiar y pegar.',['Resultado de la conversación','Duda médica derivada, si la hubo','Fecha del siguiente contacto'],'Herramientas y accesos · Expectativas']];
+var tb=d.getElementById('wtabs'),mn=d.getElementById('wmain'),sd=d.getElementById('wside');if(!tb)return;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function show(i){tb.innerHTML=T.map(function(x,j){return '<button type="button" role="tab" aria-selected="'+(j===i)+'" class="'+(j===i?'on':'')+'" data-i="'+j+'">'+esc(x[0])+'</button>'}).join('');
+var x=T[i];mn.innerHTML='<div class="lbl">'+esc(x[1])+'</div><h4>'+esc(x[2])+'</h4><div class="ans">'+x[3].map(function(a){return '<span>'+esc(a)+'</span>'}).join('')+'</div><div class="src">Se construye con · '+esc(x[4])+'</div>';
+sd.innerHTML='<b>Paciente</b>[Nombre]<b>Clínica</b>Halo Longevity o Dermika<b>Coordinadora</b>[Coordinadora]<b>Siguiente paso</b>Valoración con la doctora'}
+tb.addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b)show(+b.dataset.i)});
+show(4);
+})();
+</script>
+</body>
+</html>
